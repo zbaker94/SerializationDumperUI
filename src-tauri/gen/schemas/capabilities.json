@@ -1,0 +1,1 @@
+{"default":{"identifier":"default","description":"Default capabilities for SerializationDumperUI","local":true,"windows":["main"],"permissions":["core:default","dialog:default","fs:default","fs:allow-read-file","fs:allow-write-file","fs:allow-appdata-read","fs:allow-appdata-write","fs:allow-appdata-meta"]}}
